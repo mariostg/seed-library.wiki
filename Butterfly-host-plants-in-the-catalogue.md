@@ -29,7 +29,7 @@ Following alphabetical order of the catalogue plants (latin name), for each plan
 ## Sources:
 **Butterflies and Moths of North America (BAMONA)**
 https://www.butterfliesandmoths.org/ 
-‘’The BAMONA project aims to serve as a one-stop database of butterfly and moth data that scientists can use to form or to address research questions. While it is a collaborative effort between individuals with varying levels of knowledge and experience with Lepidoptera, contributors share a common goal of assembling high quality data on butterfly and moth distribution. [...] The BAMONA project is based upon work previously supported by the U.S. Geological Survey (USGS) Northern Prairie Wildlife Research Center (1995-2003) and the USGS National Biological Information Infrastructure (NBII) Program (2004-2011).’’
+> ‘’The BAMONA project aims to serve as a one-stop database of butterfly and moth data that scientists can use to form or to address research questions. While it is a collaborative effort between individuals with varying levels of knowledge and experience with Lepidoptera, contributors share a common goal of assembling high quality data on butterfly and moth distribution. [...] The BAMONA project is based upon work previously supported by the U.S. Geological Survey (USGS) Northern Prairie Wildlife Research Center (1995-2003) and the USGS National Biological Information Infrastructure (NBII) Program (2004-2011).’’
 
 **Bugguide**
 [Bugguide.net](http://bugguide.net/)
